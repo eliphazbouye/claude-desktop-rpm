@@ -1,7 +1,7 @@
-%global claude_version 5.11492.5
+%global claude_version 19.9903.0
 # Electron bundled by upstream (usr/lib/claude-desktop/version in the .deb).
 # Informational only — we no longer download Electron ourselves.
-%global electron_ver   45.2.1
+%global electron_ver   45.7.0
 
 # The Debian package name for the arch we are building. Anthropic publishes
 # amd64 and arm64 only, which is what ExclusiveArch below restricts us to.
@@ -233,6 +233,9 @@ fi
 gtk-update-icon-cache -f -t %{_datadir}/icons/hicolor &>/dev/null || :
 
 %changelog
+* Thu Dec 10 2026 Claude Desktop Linux Maintainers - 19.9903.0-1
+- update to Claude Desktop 19.9903.0 (Electron 45.7.0, bundled upstream)
+
 * Sat Nov 14 2026 Claude Desktop Linux Maintainers - 5.11492.5-1
 - update to Claude Desktop 5.11492.5 (Electron 45.2.1, bundled upstream)
 - require pipewire-libs, which the native binding now links against
